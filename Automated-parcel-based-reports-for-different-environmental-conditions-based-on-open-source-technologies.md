@@ -111,6 +111,7 @@ Populating of the document with content starts by adding a first page dedicated 
 
 <figure>
   <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/698dc554-65ab-4b56-a60e-fdde31563567">
+
   <figcaption>Figure 2. Mockup of page layout for parcel-based reports </figcaption>
 </figure>
 
