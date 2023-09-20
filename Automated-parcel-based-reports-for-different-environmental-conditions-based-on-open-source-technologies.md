@@ -114,6 +114,8 @@ Populating of the document with content starts by adding a first page dedicated 
 <figcaption>Figure 2. Mockup of page layout for parcel-based reports</figcaption>
 
 <br>
+<br>
+<br>
 
 ![Figure 3. Example slope characteristic output of a parcel-based report](https://github.com/Edah94/ParcelInsights/assets/92268344/bb57e244-b3b4-439b-82db-b982ab0292c4)
 <figcaption>Figure 3. Example slope characteristic output of a parcel-based report</figcaption>
