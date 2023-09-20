@@ -136,12 +136,12 @@ By examining the results in Table 2. it is conclusive that the processed aspect 
 Regarding the aspect layer, the situation differs. High degree value inconsistency is present among all three results. Moreover, both results from ArcGIS Pro show that flat category does not exist within the study area, which is also evident from visual inspection in Figure 5. Note that the flat category within the visualization does not exist since in ArcGIS Pro it is not possible to categorize a non-existent value. This discrepancy suggests that during the categorization of orientations in Rasterio, the value “-1” representing the flat surface was not properly assigned to a category. When the processed layer is imported into ArcGIS Pro, the band displays values ranging from 0.132 to 359.9. 
 
 <figure>
-  <img src="/uploads/3b163b0bcb7dcc701797bc6115ec6429/Slope_validation.png">
+  <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/15e9b7c3-7a68-4f13-b830-c24ce1662e4f">
   <figcaption>Figure 4. Slope overlay comparison between ArcGIS Pro and Rasterio clipping method outputs </figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/6727791366b78af8426e2550f7bbcabc/Aspect_validation.png">
+  <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/6ed861e2-67c2-4c5c-a1fd-65f164d50d31">
   <figcaption>Figure 5. Processed aspect layer orientation distribution </figcaption>
 </figure>
 
