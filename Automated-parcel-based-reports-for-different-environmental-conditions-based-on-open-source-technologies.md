@@ -38,7 +38,7 @@ Links to the relevant project management files:
 - [Risk Matrix](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/RiskMatrix.xlsx)
 
 ### Work Breakdown Structure
-![WorkBreakdownStructure](/uploads/fba344efe52e9f3e9103a5fd3a7d2347/WorkBreakdownStructure.png)
+![WorkBreakdownStructure](https://github.com/Edah94/ParcelInsights/assets/92268344/ffbd578d-af88-4441-82b3-e3bab33b464a)
 
 ### Project Milestones
 ![Milestones](/uploads/8673dbf91b77a3840c6a44cc13b49445/Milestones.png)
