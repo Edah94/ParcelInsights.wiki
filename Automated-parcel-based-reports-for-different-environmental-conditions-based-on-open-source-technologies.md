@@ -84,6 +84,7 @@ Front-end component designs a web page (as seen in Figure 1.) dedicated to enabl
 
 <figure>
   <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/84c2f5f2-e1cd-47bd-9468-048bfe105945">
+
   <figcaption>Figure 1. The ParcelInsights web page. Top: the initial web page view. Bottom: the ‘status’ section after the user has clicked on one of the parcels highlighted on the map. </figcaption>
 </figure>
 
