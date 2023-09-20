@@ -145,6 +145,11 @@ Regarding the aspect layer, the situation differs. High degree value inconsisten
   <figcaption>Figure 5. Processed aspect layer orientation distribution </figcaption>
 </figure>
 
+<br>
+<br>
+<br>
+
+
 Table 2. Comparison of aspect and slope values in % derived from source data and processed data within Python environment and ArcGIS Pro
 
 | Layer  | Category | Source data (ArcGIS Pro)  | Processed data (ArcGIS Pro) | Processed data (Rasterio) |
