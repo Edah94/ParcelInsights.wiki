@@ -140,6 +140,8 @@ Regarding the aspect layer, the situation differs. High degree value inconsisten
   <figcaption>Figure 4. Slope overlay comparison between ArcGIS Pro and Rasterio clipping method outputs </figcaption>
 </figure>
 
+<br>
+
 <figure>
   <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/6ed861e2-67c2-4c5c-a1fd-65f164d50d31">
   <figcaption>Figure 5. Processed aspect layer orientation distribution </figcaption>
@@ -147,8 +149,6 @@ Regarding the aspect layer, the situation differs. High degree value inconsisten
 
 <br>
 <br>
-<br>
-
 
 Table 2. Comparison of aspect and slope values in % derived from source data and processed data within Python environment and ArcGIS Pro
 
