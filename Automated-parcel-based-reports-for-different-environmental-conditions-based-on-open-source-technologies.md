@@ -120,6 +120,10 @@ Populating of the document with content starts by adding a first page dedicated 
 
 Table 2. Comparison of aspect and slope values derived from source data and processed data within Python environment and ArcGIS Pro
 
+<figure>
+  <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/eef7a299-e833-470d-9153-b07d13c847ad">
+</figure>
+
 
 
 # 3. Results
