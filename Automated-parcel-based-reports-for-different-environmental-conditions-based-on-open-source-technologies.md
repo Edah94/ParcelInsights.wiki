@@ -141,6 +141,7 @@ Regarding the aspect layer, the situation differs. High degree value inconsisten
 </figure>
 
 <br>
+<br>
 
 <figure>
   <img src="https://github.com/Edah94/ParcelInsights/assets/92268344/6ed861e2-67c2-4c5c-a1fd-65f164d50d31">
