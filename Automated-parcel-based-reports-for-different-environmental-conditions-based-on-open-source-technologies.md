@@ -18,7 +18,7 @@
 | Project Name| Automated parcel-based reports for different environmental conditions based on open-source technologies |
 | Project Acronym     | ParcelInsights                                                                                     |
 | Project Manager     | Edah Šahinović                                                                              |
-| Keywords | Land parcel reports, automation, open geospatial consortium web services, open-source libraries                                                       |
+| Keywords | Land parcel reports, automation, GIS, Open Geospatial Consortium Web Services, open-source libraries                                                       |
 | Start Date          | 3/7/2023                                                                                  |
 | End Date            | 6/30/2023                                                                                 |
 
