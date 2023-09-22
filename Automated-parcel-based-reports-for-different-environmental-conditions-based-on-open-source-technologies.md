@@ -216,9 +216,9 @@ Requirements:
 
 
 In order to run the tool successfully on your local machine, please follow these steps:
-1. Download the complete 'src' directory found on this project's GitHub repository
-2. After the download, open the Command Prompt (assuming you are a Windows OS user) and navigate inside the acquired directory by typing 'cd' and after a whitespace pasting the absolute path towards the folder (e.g.: `cd C:\Users\acer\src`)
-3. While navigating within the directory, initiate another command by typing: `pip install requirements.txt` (be advised that it is recommended that you do this within the virtual environment to avoid the Python versioning conflict. For more information check this [video](https://www.youtube.com/watch?v=ohlRbcasPAc)
-4. Lastly, enter the command: `python app.py` to initiate the script.
-5. By default, the local server should be run on _http://127.0.0.1:5000_. If not, than please advise the Command Promp on the 3rd line after running the script
+1. Download the complete 'src' directory found on this project's GitHub repository;
+2. After the download, open the Command Prompt (assuming you are a Windows OS user) and navigate inside the acquired directory by typing 'cd' and after a whitespace pasting the absolute path towards the folder (e.g.: `cd C:\Users\acer\src`);
+3. While navigating within the directory, initiate another command by typing: `pip install requirements.txt` (be advised that it is recommended that you do this within the virtual environment to avoid the Python versioning conflict. For more information check this [video](https://www.youtube.com/watch?v=ohlRbcasPAc);
+4. Lastly, enter the command: `python app.py` to initiate the script;
+5. By default, the local server should be run on _http://127.0.0.1:5000_. If not, then please advise the Command Prompt on the 3rd line after running the script.
 6. Follow the instructions provided on the web platform :)
