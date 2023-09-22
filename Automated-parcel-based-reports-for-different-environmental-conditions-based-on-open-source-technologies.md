@@ -27,15 +27,15 @@
 
 Links to the relevant project management files:
 
-- [Project Overview Document](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/Sahinovic_ProjectOverviewDocument.docx)
+- [Project Overview Document](https://github.com/Edah94/ParcelInsights/blob/main/project_management/Sahinovic_ProjectOverviewDocument.docx)
 
-- [Gannt Chart](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/GanntChart.xlsx)
+- [Gannt Chart](https://github.com/Edah94/ParcelInsights/blob/main/project_management/GanntChart.xlsx)
 
-- [PERT Diagram](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/PERTDiagram.pptx)
+- [PERT Diagram](https://github.com/Edah94/ParcelInsights/blob/main/project_management/PERTDiagram.pptx)
 
-- [Time Sheet](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/TimeSheetTemplate.xlsx)
+- [Time Sheet](https://github.com/Edah94/ParcelInsights/blob/main/project_management/TimeSheetTemplate.xlsx)
 
-- [Risk Matrix](https://git.sbg.ac.at/st22_512323/i3-project-st23-sahinovic/-/blob/main/project_management/RiskMatrix.xlsx)
+- [Risk Matrix](https://github.com/Edah94/ParcelInsights/blob/main/project_management/RiskMatrix.xlsx)
 
 ### Work Breakdown Structure
 ![WorkBreakdownStructure](https://github.com/Edah94/ParcelInsights/assets/92268344/ffbd578d-af88-4441-82b3-e3bab33b464a)
